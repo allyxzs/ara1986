@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="314" viewBox="0 0 720 314">
+<rect width="720" height="314" fill="#0b0f17"/>
+<text x="24" y="34" font-family="sans-serif" font-size="20" font-weight="bold" fill="#e8edf5">Shelf at a glance (books)</text>
+<text x="24" y="78" font-family="sans-serif" font-size="15" fill="#9fb0c7">books</text>
+<rect x="170" y="56" width="368.0" height="34" rx="8" fill="#fb923c"/>
+<text x="548.0" y="78" font-family="sans-serif" font-size="15" font-weight="bold" fill="#e8edf5">48</text>
+<text x="24" y="126" font-family="sans-serif" font-size="15" fill="#9fb0c7">favorites</text>
+<rect x="170" y="104" width="92.0" height="34" rx="8" fill="#fb923c"/>
+<text x="272.0" y="126" font-family="sans-serif" font-size="15" font-weight="bold" fill="#e8edf5">12</text>
+<text x="24" y="174" font-family="sans-serif" font-size="15" fill="#9fb0c7">cooked / year</text>
+<rect x="170" y="152" width="276.0" height="34" rx="8" fill="#fb923c"/>
+<text x="456.0" y="174" font-family="sans-serif" font-size="15" font-weight="bold" fill="#e8edf5">36</text>
+<text x="24" y="222" font-family="sans-serif" font-size="15" fill="#9fb0c7">wishlist</text>
+<rect x="170" y="200" width="38.3" height="34" rx="8" fill="#fb923c"/>
+<text x="218.3" y="222" font-family="sans-serif" font-size="15" font-weight="bold" fill="#e8edf5">5</text>
+<text x="24" y="270" font-family="sans-serif" font-size="15" fill="#9fb0c7">capacity</text>
+<rect x="170" y="248" width="460.0" height="34" rx="8" fill="#fb923c"/>
+<text x="640.0" y="270" font-family="sans-serif" font-size="15" font-weight="bold" fill="#e8edf5">60</text>
+</svg>
